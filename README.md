@@ -1,4 +1,4 @@
-# 節能補助王--仁禾管理顧問
+# 節能補助王--仁禾資訊管理
 
 網址：https://web7.subsidyking.tw/ （GitHub Pages，repo：tommyliu2009/energy-subsidy）
 

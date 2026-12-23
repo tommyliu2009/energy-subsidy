@@ -6,7 +6,7 @@
 - 主題：節能與設備汰換補助
 - 更新：2026-12-23（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
-- 維護：仁禾管理顧問
+- 維護：仁禾資訊管理
 
 ## 最新內容
 - 2025-09-30 115年「節能績效保證專案示範推廣補助計畫」：https://www.moeaea.gov.tw/ECW/populace/Law/Content.aspx?menu_id=26792
@@ -40,4 +40,4 @@
 - 研發補助王：https://web20.subsidyking.tw/
 - 獎補助資訊網：https://www.grantking.tw/
 - 減碳補助王：https://web4.subsidyking.tw/
-- 仁禾管理顧問：https://web18.subsidyking.tw/
+- 仁禾資訊管理：https://web18.subsidyking.tw/
